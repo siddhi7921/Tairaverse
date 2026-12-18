@@ -1,87 +1,95 @@
-# 🚀 Tairaverse — Your Smart Job Application Hub
+# Welcome to Your Miaoda Project
+Miaoda Application Link URL
+    URL:https://medo.dev/projects/app-99qcxltnxwxt
 
-**Tairaverse** is a modern, all-in-one **job application management platform** built especially for **students and fresh graduates**.  
-It transforms the chaotic job search process into a **clean, organized, and data-driven experience**.
+# Welcome to Your Miaoda Project
 
-🔗 **Live Demo:** https://app-99qcxltnxwxt.appmedo.com
+## Project Info
 
----
+## Project Directory
 
-## 🌟 Why Tairaverse?
+```
+├── README.md # Documentation
+├── components.json # Component library configuration
+├── index.html # Entry file
+├── package.json # Package management
+├── postcss.config.js # PostCSS configuration
+├── public # Static resources directory
+│   ├── favicon.png # Icon
+│   └── images # Image resources
+├── src # Source code directory
+│   ├── App.tsx # Entry file
+│   ├── components # Components directory
+│   ├── context # Context directory
+│   ├── db # Database configuration directory
+│   ├── hooks # Common hooks directory
+│   ├── index.css # Global styles
+│   ├── layout # Layout directory
+│   ├── lib # Utility library directory
+│   ├── main.tsx # Entry file
+│   ├── routes.tsx # Routing configuration
+│   ├── pages # Pages directory
+│   ├── services # Database interaction directory
+│   ├── types # Type definitions directory
+├── tsconfig.app.json # TypeScript frontend configuration file
+├── tsconfig.json # TypeScript configuration file
+├── tsconfig.node.json # TypeScript Node.js configuration file
+└── vite.config.ts # Vite configuration file
+```
 
-Job hunting often means scattered notes, forgotten applications, and zero insights.  
-**Tairaverse fixes that.**
+## Tech Stack
 
-✔ Track every application  
-✔ Visualize progress with analytics  
-✔ Optimize resumes for better chances  
-✔ Stay organized, confident, and focused  
+Vite, TypeScript, React, Supabase
 
----
+## Development Guidelines
 
-## ✨ Key Features
+### How to edit code locally?
 
-### 📊 Analytics Dashboard
-- Interactive charts and visual insights
-- Track application status, trends, and progress at a glance
+You can choose [VSCode](https://code.visualstudio.com/Download) or any IDE you prefer. The only requirement is to have Node.js and npm installed.
 
-### 🗂 Job Tracker (Full CRUD)
-- Create, read, update, and delete job applications
-- Store company names, roles, status, dates, and notes
+### Environment Requirements
 
-### 🧠 Resume Optimization Helper
-- Structured guidance to improve resume quality
-- Helps users align resumes with job requirements
+```
+# Node.js ≥ 20
+# npm ≥ 10
+Example:
+# node -v   # v20.18.3
+# npm -v    # 10.8.2
+```
 
-### 📱 Responsive SaaS-Style UI
-- Clean, modern, and minimal design
-- Fully responsive across desktop, tablet, and mobile
+### Installing Node.js on Windows
 
----
+```
+# Step 1: Visit the Node.js official website: https://nodejs.org/, click download. The website will automatically suggest a suitable version (32-bit or 64-bit) for your system.
+# Step 2: Run the installer: Double-click the downloaded installer to run it.
+# Step 3: Complete the installation: Follow the installation wizard to complete the process.
+# Step 4: Verify installation: Open Command Prompt (cmd) or your IDE terminal, and type `node -v` and `npm -v` to check if Node.js and npm are installed correctly.
+```
 
-## 🛠 Tech Stack
+### Installing Node.js on macOS
 
-| Layer        | Technology |
-|-------------|------------|
-| Frontend    | Modern JavaScript Framework |
-| Backend     | **Supabase** |
-| Database    | PostgreSQL (Supabase) |
-| Charts      | Interactive Chart Library |
-| Design      | SaaS-inspired Responsive UI |
-| Hosting     | AppMedo |
+```
+# Step 1: Using Homebrew (Recommended method): Open Terminal. Type the command `brew install node` and press Enter. If Homebrew is not installed, you need to install it first by running the following command in Terminal:
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+Alternatively, use the official installer: Visit the Node.js official website. Download the macOS .pkg installer. Open the downloaded .pkg file and follow the prompts to complete the installation.
+# Step 2: Verify installation: Open Command Prompt (cmd) or your IDE terminal, and type `node -v` and `npm -v` to check if Node.js and npm are installed correctly.
+```
 
----
+### After installation, follow these steps:
 
-## 🔐 Data & Performance
+```
+# Step 1: Download the code package
+# Step 2: Extract the code package
+# Step 3: Open the code package with your IDE and navigate into the code directory
+# Step 4: In the IDE terminal, run the command to install dependencies: npm i
+# Step 5: In the IDE terminal, run the command to start the development server: npm run dev -- --host 127.0.0.1
+# Step 6: if step 5 failed, try this command to start the development server: npx vite --host 127.0.0.1
+```
 
-- **Supabase Cloud Database** for reliable, secure data persistence
-- Fast load times and smooth UI interactions
-- Scalable architecture for future feature expansion
+### How to develop backend services?
 
----
+Configure environment variables and install relevant dependencies.If you need to use a database, please use the official version of Supabase.
 
-## 🎯 Target Users
+## Learn More
 
-- College students  
-- Fresh graduates  
-- First-time job seekers  
-- Anyone managing multiple job applications  
-
----
-
-## 🚧 Roadmap (Future Enhancements)
-
-- 🔔 Application reminders & notifications  
-- 🤖 AI-powered resume suggestions  
-- 📄 Export applications as PDF/Excel  
-- 🔑 Advanced authentication & profiles  
-
----
-
-## 🖥 Local Setup (Optional)
-
-```bash
-git clone https://github.com/yourusername/tairaverse.git
-cd tairaverse
-npm install
-npm run dev
+You can also check the help documentation: Download and Building the app（ [https://intl.cloud.baidu.com/en/doc/MIAODA/s/download-and-building-the-app-en](https://intl.cloud.baidu.com/en/doc/MIAODA/s/download-and-building-the-app-en)）to learn more detailed content.
